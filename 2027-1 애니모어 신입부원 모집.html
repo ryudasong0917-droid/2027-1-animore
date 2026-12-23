@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2027-1 애니모어 신입 부원 모집 🐶🐱</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-1: #fff5f8;
+      --bg-2: #fffaf5;
+      --card: #ffffff;
+      --soft: #fff2f6;
+      --text: #2b2428;
+      --muted: #786a71;
+      --primary: #ec407a;
+      --primary-grad: linear-gradient(135deg, #ff7b61 0%, #ec407a 100%);
+      --border: #f3dce4;
+      --danger: #e11d48;
+      --radius-lg: 26px;
+      --radius-md: 16px;
+      --radius-sm: 12px;
+      --shadow: 0 18px 45px rgba(236, 64, 122, 0.11);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at 12% 10%, #ffe4ec 0%, transparent 42%),
+        radial-gradient(circle at 88% 18%, #ffefe4 0%, transparent 40%),
+        linear-gradient(180deg, var(--bg-1) 0%, var(--bg-2) 100%);
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+      padding: 28px 16px 48px;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1.5px solid rgba(243, 220, 228, 0.9);
+      border-radius: var(--radius-lg);
+      padding: 32px 28px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .brand-header {
+      text-align: center;
+      padding-bottom: 20px;
+      margin-bottom: 20px;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .logo-wrap {
+      width: 84px;
+      height: 84px;
+      margin: 0 auto 12px;
+      border-radius: 26px;
+      background: #fff;
+      border: 2px solid #fce4ec;
+      padding: 6px;
+      box-shadow: 0 8px 20px rgba(236, 64, 122, 0.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .brand-logo {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 18px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--soft);
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 12.5px;
+      padding: 5px 13px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+      border: 1px solid #fbd4e2;
+    }
+
+    .brand-title {
+      margin: 0;
+      font-size: 21px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .progress-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .progress {
+      flex: 1;
+      height: 8px;
+      background: #f8e9ee;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      width: 33.33%;
+      height: 100%;
+      background: var(--primary-grad);
+      border-radius: 999px;
+      transition: width 0.3s ease;
+    }
+
+    .step-text {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--primary);
+      white-space: nowrap;
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: 21px;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 14.5px;
+    }
+
+    .page { display: none; animation: fadeIn 0.25s ease; }
+    .page.active { display: block; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .policy-box {
+      background: linear-gradient(180deg, #fff9fb 0%, #fffcf9 100%);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      font-size: 13.5px;
+      margin-bottom: 16px;
+    }
+
+    .policy-box h2 {
+      margin: 0 0 10px;
+      font-size: 14.5px;
+      color: var(--text);
+    }
+
+    .policy-box ul {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--muted);
+    }
+
+    .policy-box li + li { margin-top: 6px; }
+
+    .section-pill {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: #c23363;
+      background: #ffeef4;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .field { margin-bottom: 18px; }
+
+    label {
+      display: block;
+      font-weight: 600;
+      font-size: 14px;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    .field-example {
+      margin: -2px 0 7px;
+      font-size: 12.5px;
+      color: #9b8c93;
+      font-style: italic;
+    }
+
+    .req { color: var(--danger); margin-left: 2px; }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1.5px solid #edd6df;
+      border-radius: var(--radius-sm);
+      font-size: 14.5px;
+      font-family: inherit;
+      color: var(--text);
+      background: #fffdfd;
+      transition: border-color 0.15s, box-shadow 0.15s, background 0.15s;
+    }
+
+    input::placeholder,
+    textarea::placeholder {
+      color: #b4a3ab;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      outline: none;
+      background: #fff;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 4px rgba(236, 64, 122, 0.12);
+    }
+
+    .is-invalid {
+      border-color: var(--danger) !important;
+      background: #fff6f8 !important;
+    }
+
+    textarea {
+      min-height: 108px;
+      resize: vertical;
+    }
+
+    .etc-input {
+      margin-top: 10px;
+      display: none;
+    }
+
+    .radio-group {
+      display: flex;
+      gap: 10px;
+      margin-top: 6px;
+    }
+
+    .radio-option {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 14px;
+      border: 1.5px solid #edd6df;
+      border-radius: 14px;
+      font-weight: 600;
+      font-size: 14.5px;
+      cursor: pointer;
+      background: #fffdfd;
+      margin-bottom: 0;
+      transition: all 0.16s ease;
+    }
+
+    .radio-option:has(input:checked) {
+      border-color: var(--primary);
+      background: var(--soft);
+      color: #c2255c;
+      box-shadow: 0 4px 12px rgba(236, 64, 122, 0.12);
+    }
+
+    .radio-option input[type="radio"] {
+      accent-color: var(--primary);
+      width: 16px;
+      height: 16px;
+      margin: 0;
+    }
+
+    .notice-red {
+      display: none;
+      margin-top: 10px;
+      padding: 11px 14px;
+      border-radius: 12px;
+      background: #fff1f2;
+      border: 1px solid #fecdd3;
+      color: var(--danger);
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+
+    .exec-questions {
+      display: none;
+      margin-top: 16px;
+      padding: 18px;
+      background: linear-gradient(180deg, #fff5f8 0%, #fffaf6 100%);
+      border: 1.5px solid #f7d6e2;
+      border-radius: var(--radius-md);
+    }
+
+    .consent {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      background: var(--soft);
+      border: 1.5px solid #f5d0de;
+      border-radius: 14px;
+      padding: 15px 16px;
+      font-size: 14px;
+      color: var(--text);
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .consent:has(input:checked) {
+      border-color: var(--primary);
+      box-shadow: 0 4px 14px rgba(236, 64, 122, 0.11);
+    }
+
+    .consent input[type="checkbox"] {
+      margin-top: 3px;
+      width: 18px;
+      height: 18px;
+      accent-color: var(--primary);
+      flex-shrink: 0;
+    }
+
+    .error {
+      color: var(--danger);
+      font-size: 12.5px;
+      font-weight: 500;
+      margin-top: 6px;
+      display: none;
+    }
+
+    .actions {
+      display: flex;
+      gap: 10px;
+      margin-top: 26px;
+    }
+
+    button {
+      border: none;
+      border-radius: 14px;
+      padding: 14px 20px;
+      font-size: 15px;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      transition: transform 0.1s ease, filter 0.15s ease, opacity 0.15s ease;
+    }
+
+    button:active { transform: scale(0.985); }
+    button:disabled { opacity: 0.65; cursor: not-allowed; }
+
+    .btn-primary {
+      flex: 1.6;
+      background: var(--primary-grad);
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(236, 64, 122, 0.28);
+    }
+
+    .btn-primary:hover:not(:disabled) { filter: brightness(0.97); }
+
+    .btn-secondary {
+      flex: 0.7;
+      background: #f5eff2;
+      color: #5a4c53;
+    }
+
+    .btn-ghost {
+      flex: 0.6;
+      background: transparent;
+      color: #8b7b82;
+      border: 1.5px solid #eadce1;
+    }
+
+    .done-card {
+      display: none;
+      text-align: center;
+      padding: 18px 8px 6px;
+    }
+
+    .done-emoji {
+      font-size: 46px;
+      margin-bottom: 10px;
+    }
+
+    .done-card h2 {
+      margin: 0 0 8px;
+      font-size: 22px;
+    }
+
+    .done-card p {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 14.5px;
+    }
+
+    .summary-box {
+      text-align: left;
+      background: #fff9fb;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      font-size: 13.5px;
+      margin-bottom: 20px;
+    }
+
+    .summary-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 6px 0;
+      border-bottom: 1px dashed #f0dce3;
+    }
+
+    .summary-row:last-child { border-bottom: none; }
+    .summary-key { color: var(--muted); font-weight: 500; }
+    .summary-val { color: var(--text); font-weight: 600; text-align: right; }
+
+    .footer-note {
+      text-align: center;
+      margin-top: 16px;
+      font-size: 12.5px;
+      color: #9b8c93;
+    }
+
+    @media (max-width: 560px) {
+      .grid { grid-template-columns: 1fr; gap: 0; }
+      .card { padding: 26px 20px; border-radius: 22px; }
+      .actions { flex-direction: column-reverse; }
+      .actions button { width: 100%; flex: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <form class="card" id="recruitForm" novalidate>
+      <header class="brand-header">
+        <div class="logo-wrap">
+          <img
+            id="logoImg"
+            src="./로고.jpg"
+            data-fallback-src="file:///C:/Users/user/OneDrive/%EB%B0%94%ED%83%95%20%ED%99%94%EB%A9%B4/%EC%95%A0%EB%8B%88%EB%AA%A8%EC%96%B4/%EC%95%A0%EB%8B%88%EB%AA%A8%EC%96%B4%2027-1/%EB%A1%9C%EA%B3%A0.jpg"
+            alt="애니모어 로고"
+            class="brand-logo"
+          />
+        </div>
+        <span class="badge">🐶 ANIMORE 🐱</span>
+        <p class="brand-title">2027-1 애니모어 신입 부원 모집</p>
+      </header>
+
+      <div class="progress-wrap" id="progressWrap">
+        <div class="progress" aria-hidden="true">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <span class="step-text" id="stepText">1 / 3 단계</span>
+      </div>
+
+      <!-- 1페이지: 개인정보 수집·이용 동의 -->
+      <section class="page active" id="page1" aria-label="1페이지 개인정보 수집 및 이용 동의">
+        <h1>개인정보 수집·이용 동의</h1>
+        <p class="subtitle">동아리 지원서 작성을 위해 아래 내용을 확인하고 동의해 주세요.</p>
+
+        <div class="policy-box">
+          <h2>🐾 개인정보 안내 사항</h2>
+          <ul>
+            <li><strong>수집 항목:</strong> 이름, 학번, 전공/학부, 연락처, 이메일, 가입 경로, 지원 동기, 봉사활동 경험, 희망 활동, 친목 활동 참여 의향, (집행부 지원 시) 집행부 지원 동기 및 희망 활동</li>
+            <li><strong>이용 목적:</strong> 신입 부원 및 집행부 선발 심사, 면접·결과 안내 및 동아리 운영 연락</li>
+            <li><strong>보유 및 이용 기간:</strong> 모집 종료 및 선발 절차 완료 후 지체 없이 파기(단, 최종 합격자는 부원 명부 유지 기간 동안 보관)</li>
+            <li>동의를 거부할 권리가 있으나, 미동의 시 지원서 접수가 제한됩니다.</li>
+          </ul>
+        </div>
+
+        <label class="consent">
+          <input id="consent" name="consent" type="checkbox" required />
+          <span><strong>[필수]</strong> 위 개인정보 수집·이용 내용을 확인했으며 이에 동의합니다.</span>
+        </label>
+        <div class="error" data-for="consent">개인정보 수집·이용에 동의해야 다음 단계로 이동할 수 있어요.</div>
+
+        <div class="actions">
+          <button type="button" class="btn-primary" id="toPage2Btn">동의하고 다음으로 →</button>
+        </div>
+      </section>
+
+      <!-- 2페이지: 신입 부원 기본 정보 -->
+      <section class="page" id="page2" aria-label="2페이지 신입 부원 기본 정보">
+        <h1>신입 부원 지원서 🐾</h1>
+        <p class="subtitle">모든 항목을 작성해야 3페이지(집행부 모집)로 이동할 수 있어요.</p>
+
+        <span class="section-pill">신입 부원 기본 정보</span>
+
+        <div class="grid">
+          <div class="field">
+            <label for="name">이름 <span class="req">*</span></label>
+            <p class="field-example">홍길동</p>
+            <input id="name" name="name" type="text" required />
+            <div class="error" data-for="name">이름을 입력해 주세요.</div>
+          </div>
+
+          <div class="field">
+            <label for="studentId">학번 <span class="req">*</span></label>
+            <p class="field-example">202700000</p>
+            <input id="studentId" name="studentId" type="text" required />
+            <div class="error" data-for="studentId">학번을 입력해 주세요.</div>
+          </div>
+        </div>
+
+        <div class="grid">
+          <div class="field">
+            <label for="major">전공 / 학부 <span class="req">*</span></label>
+            <p class="field-example">수산과학대학 수산생명과학부 자원생물학과</p>
+            <input id="major" name="major" type="text" required />
+            <div class="error" data-for="major">전공 또는 학부를 입력해 주세요.</div>
+          </div>
+
+          <div class="field">
+            <label for="phone">연락처 <span class="req">*</span></label>
+            <p class="field-example">01000000000 숫자만 작성해 주세요</p>
+            <input id="phone" name="phone" type="tel" inputmode="numeric" maxlength="11" required />
+            <div class="error" data-for="phone">올바른 연락처 형식을 입력해 주세요.</div>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="email">이메일 <span class="req">*</span></label>
+          <p class="field-example">123456@naver.com</p>
+          <input id="email" name="email" type="email" required />
+          <div class="error" data-for="email">올바른 이메일 주소를 입력해 주세요.</div>
+        </div>
+
+        <div class="field">
+          <label for="joinRoute">가입 경로 <span class="req">*</span></label>
+          <select id="joinRoute" name="joinRoute" required>
+            <option value="">선택해 주세요</option>
+            <option value="에타 모집글">에타 모집글</option>
+            <option value="지인 추천">지인 추천</option>
+            <option value="SNS">SNS</option>
+            <option value="기타">기타</option>
+          </select>
+          <input
+            id="joinRouteEtc"
+            name="joinRouteEtc"
+            type="text"
+            class="etc-input"
+            placeholder="기타 가입 경로를 입력해 주세요"
+          />
+          <div class="error" data-for="joinRoute">가입 경로를 선택해 주세요.</div>
+          <div class="error" data-for="joinRouteEtc">기타 가입 경로를 입력해 주세요.</div>
+        </div>
+
+        <div class="field">
+          <label for="intro">지원 동기 <span class="req">*</span></label>
+          <textarea id="intro" name="intro" placeholder="애니모어에 지원하게 된 이유를 적어주세요." required></textarea>
+          <div class="error" data-for="intro">지원 동기를 입력해 주세요.</div>
+        </div>
+
+        <div class="field">
+          <label for="volunteerExp">봉사활동을 한 경험이 있다면 작성해주세요. <span class="req">*</span></label>
+          <textarea
+            id="volunteerExp"
+            name="volunteerExp"
+            placeholder="참여 기간, 활동 내용, 느낀 점 등을 적어주세요. (없다면 '없음' 입력)"
+            required
+          ></textarea>
+          <div class="error" data-for="volunteerExp">봉사활동 경험을 입력해 주세요. (없다면 '없음' 입력)</div>
+        </div>
+
+        <div class="field">
+          <label for="desiredActivity">동아리 활동으로 하고 싶으신 것이 있다면 작성해주세요. <span class="req">*</span></label>
+          <textarea
+            id="desiredActivity"
+            name="desiredActivity"
+            placeholder="기획하고 싶은 봉사, 캠페인, 스터디, 프로젝트 등을 적어주세요."
+            required
+          ></textarea>
+          <div class="error" data-for="desiredActivity">동아리 활동으로 하고 싶은 것을 입력해 주세요.</div>
+        </div>
+
+        <div class="field">
+          <label>소모임, 활동 등 친목 활동에 많이 참여할 의향이 있으실까요? <span class="req">*</span></label>
+          <div class="radio-group" role="radiogroup" aria-label="소모임, 활동 등 친목 활동 참여 의향">
+            <label class="radio-option">
+              <input type="radio" name="socialParticipation" value="예" required />
+              <span>예</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="socialParticipation" value="아니요" required />
+              <span>아니요</span>
+            </label>
+          </div>
+          <div class="error" data-for="socialParticipation">예 또는 아니요를 선택해 주세요.</div>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="btn-secondary" id="backToPage1Btn">← 이전</button>
+          <button type="button" class="btn-primary" id="toPage3Btn">다음 (집행부 모집) →</button>
+        </div>
+      </section>
+
+      <!-- 3페이지: 집행부 모집 -->
+      <section class="page" id="page3" aria-label="3페이지 집행부 모집">
+        <h1>집행부 모집 🐶🐱</h1>
+        <p class="subtitle">마지막 단계입니다. 집행부 지원 여부를 선택해 주세요.</p>
+
+        <span class="section-pill">집행부 지원 여부</span>
+        <div class="field">
+          <label>집행부에 지원하시겠습니까? <span class="req">*</span></label>
+          <div class="radio-group" role="radiogroup" aria-label="집행부 지원 여부">
+            <label class="radio-option">
+              <input type="radio" name="applyExecutive" value="예" required />
+              <span>예</span>
+            </label>
+            <label class="radio-option">
+              <input type="radio" name="applyExecutive" value="아니요" required />
+              <span>아니요</span>
+            </label>
+          </div>
+          <div class="error" data-for="applyExecutive">예 또는 아니요를 선택해 주세요.</div>
+          <div class="notice-red" id="executiveNoNotice">
+            '아니요'를 선택하셨습니다. 바로 제출 버튼을 눌러도 됩니다.
+          </div>
+        </div>
+
+        <div class="exec-questions" id="execQuestions">
+          <span class="section-pill">집행부 추가 문항</span>
+          <div class="field">
+            <label for="execMotivation">집행부 지원 동기를 작성해주세요. <span class="req">*</span></label>
+            <textarea
+              id="execMotivation"
+              name="execMotivation"
+              placeholder="집행부에 지원하게 된 이유를 자유롭게 작성해주세요."
+            ></textarea>
+            <div class="error" data-for="execMotivation">집행부 지원 동기를 입력해 주세요.</div>
+          </div>
+
+          <div class="field" style="margin-bottom: 0;">
+            <label for="execActivity">집행부가 된다면 자신이 하고 싶은 활동을 작성해주세요. <span class="req">*</span></label>
+            <textarea
+              id="execActivity"
+              name="execActivity"
+              placeholder="기획하고 싶은 활동, 운영 아이디어 등을 자유롭게 작성해주세요."
+            ></textarea>
+            <div class="error" data-for="execActivity">집행부로서 하고 싶은 활동을 입력해 주세요.</div>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="btn-secondary" id="backToPage2Btn">← 이전</button>
+          <button type="reset" class="btn-ghost">초기화</button>
+          <button type="submit" class="btn-primary" id="submitBtn">지원서 제출하기 🐾</button>
+        </div>
+      </section>
+
+      <!-- 제출 완료 화면 -->
+      <section class="done-card" id="doneCard" aria-live="polite">
+        <div class="done-emoji">🐶💖🐱</div>
+        <h2>지원이 완료되었어요!</h2>
+        <p>2027-1 애니모어 신입 부원 모집에 지원해 주셔서 감사합니다.</p>
+        <div class="summary-box" id="summaryBox"></div>
+        <div class="actions" style="margin-top: 0;">
+          <button type="button" class="btn-primary" id="restartBtn">처음으로 돌아가기</button>
+        </div>
+      </section>
+    </form>
+
+    <p class="footer-note">2027-1 ANIMORE · 따뜻한 마음으로 함께하는 우리 동아리 🐾</p>
+  </main>
+
+  <script>
+    const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbytfDU0WyQXi-_260RSr304SzsfFJ3uuLamCUDIDysFee__8YI-V8-YLsG089w3wn2a/exec";
+
+    const logoImg = document.getElementById("logoImg");
+    logoImg.addEventListener("error", () => {
+      const fallback = logoImg.dataset.fallbackSrc;
+      if (fallback && logoImg.src !== fallback && !logoImg.dataset.fallbackTried) {
+        logoImg.dataset.fallbackTried = "1";
+        logoImg.src = fallback;
+      }
+    });
+
+    const form = document.getElementById("recruitForm");
+    const page1 = document.getElementById("page1");
+    const page2 = document.getElementById("page2");
+    const page3 = document.getElementById("page3");
+    const doneCard = document.getElementById("doneCard");
+    const progressWrap = document.getElementById("progressWrap");
+    const summaryBox = document.getElementById("summaryBox");
+
+    const toPage2Btn = document.getElementById("toPage2Btn");
+    const backToPage1Btn = document.getElementById("backToPage1Btn");
+    const toPage3Btn = document.getElementById("toPage3Btn");
+    const backToPage2Btn = document.getElementById("backToPage2Btn");
+    const submitBtn = document.getElementById("submitBtn");
+    const restartBtn = document.getElementById("restartBtn");
+
+    const stepText = document.getElementById("stepText");
+    const progressFill = document.getElementById("progressFill");
+    const consent = document.getElementById("consent");
+
+    const phoneInput = document.getElementById("phone");
+    const joinRoute = document.getElementById("joinRoute");
+    const joinRouteEtc = document.getElementById("joinRouteEtc");
+
+    const executiveRadios = form.querySelectorAll('input[name="applyExecutive"]');
+    const executiveNoNotice = document.getElementById("executiveNoNotice");
+    const execQuestions = document.getElementById("execQuestions");
+    const execMotivation = document.getElementById("execMotivation");
+    const execActivity = document.getElementById("execActivity");
+
+    phoneInput.addEventListener("input", () => {
+      const digitsOnly = phoneInput.value.replace(/\D/g, "").slice(0, 11);
+      if (phoneInput.value !== digitsOnly) {
+        phoneInput.value = digitsOnly;
+      }
+    });
+
+    const toggleError = (name, show, inputEl = null) => {
+      const el = document.querySelector(`.error[data-for="${name}"]`);
+      if (el) el.style.display = show ? "block" : "none";
+      if (inputEl) inputEl.classList.toggle("is-invalid", show);
+    };
+
+    const goToPage = (pageNum) => {
+      doneCard.style.display = "none";
+      progressWrap.style.display = "flex";
+
+      [page1, page2, page3].forEach((p, idx) => {
+        p.classList.toggle("active", idx + 1 === pageNum);
+      });
+
+      stepText.textContent = `${pageNum} / 3 단계`;
+      progressFill.style.width = `${(pageNum / 3) * 100}%`;
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+
+    const validatePage1 = () => {
+      const ok = consent.checked;
+      toggleError("consent", !ok);
+      if (!ok) {
+        goToPage(1);
+        consent.focus();
+      }
+      return ok;
+    };
+
+    const validatePage2 = () => {
+      let valid = true;
+      let firstInvalidEl = null;
+      const markInvalid = (el) => {
+        valid = false;
+        if (!firstInvalidEl && el) firstInvalidEl = el;
+      };
+
+      const requiredIds = [
+        "name",
+        "studentId",
+        "major",
+        "joinRoute",
+        "intro",
+        "volunteerExp",
+        "desiredActivity"
+      ];
+      requiredIds.forEach((id) => {
+        const input = document.getElementById(id);
+        const isEmpty = !input.value.trim();
+        toggleError(id, isEmpty, input);
+        if (isEmpty) markInvalid(input);
+      });
+
+      if (joinRoute.value === "기타") {
+        const etcEmpty = !joinRouteEtc.value.trim();
+        toggleError("joinRouteEtc", etcEmpty, joinRouteEtc);
+        if (etcEmpty) markInvalid(joinRouteEtc);
+      } else {
+        toggleError("joinRouteEtc", false, joinRouteEtc);
+      }
+
+      const phoneVal = phoneInput.value.replace(/\D/g, "");
+      const phoneOk = /^01[016789]\d{7,8}$/.test(phoneVal);
+      toggleError("phone", !phoneOk, phoneInput);
+      if (!phoneOk) markInvalid(phoneInput);
+
+      const email = document.getElementById("email");
+      const emailVal = email.value.trim();
+      const emailOk = emailVal !== "" && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailVal);
+      toggleError("email", !emailOk, email);
+      if (!emailOk) markInvalid(email);
+
+      const selectedSocial = form.querySelector('input[name="socialParticipation"]:checked');
+      toggleError("socialParticipation", !selectedSocial);
+      if (!selectedSocial) {
+        markInvalid(form.querySelector('input[name="socialParticipation"]'));
+      }
+
+      if (!valid && firstInvalidEl) {
+        firstInvalidEl.scrollIntoView({ behavior: "smooth", block: "center" });
+        firstInvalidEl.focus({ preventScroll: true });
+      }
+      return valid;
+    };
+
+    const escapeHtml = (str) =>
+      String(str ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+
+    const showDone = (rows) => {
+      [page1, page2, page3].forEach((p) => p.classList.remove("active"));
+      progressWrap.style.display = "none";
+      summaryBox.innerHTML = rows
+        .map(
+          ([k, v]) =>
+            `<div class="summary-row"><span class="summary-key">${escapeHtml(k)}</span><span class="summary-val">${escapeHtml(v)}</span></div>`
+        )
+        .join("");
+      doneCard.style.display = "block";
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+
+    async function saveToGoogleSheet(payload) {
+      await fetch(APPS_SCRIPT_URL, {
+        method: "POST",
+        mode: "no-cors",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify(payload)
+      });
+    }
+
+    consent.addEventListener("change", () => {
+      if (consent.checked) toggleError("consent", false);
+    });
+
+    toPage2Btn.addEventListener("click", () => {
+      if (validatePage1()) goToPage(2);
+    });
+
+    backToPage1Btn.addEventListener("click", () => goToPage(1));
+
+    toPage3Btn.addEventListener("click", () => {
+      if (!validatePage1()) return;
+      if (validatePage2()) goToPage(3);
+    });
+
+    backToPage2Btn.addEventListener("click", () => goToPage(2));
+    restartBtn.addEventListener("click", () => form.reset());
+
+    joinRoute.addEventListener("change", () => {
+      const isEtc = joinRoute.value === "기타";
+      joinRouteEtc.style.display = isEtc ? "block" : "none";
+      joinRouteEtc.required = isEtc;
+      if (!isEtc) {
+        joinRouteEtc.value = "";
+        toggleError("joinRouteEtc", false, joinRouteEtc);
+      }
+    });
+
+    executiveRadios.forEach((radio) => {
+      radio.addEventListener("change", () => {
+        toggleError("applyExecutive", false);
+        const isYes = radio.value === "예" && radio.checked;
+        const isNo = radio.value === "아니요" && radio.checked;
+
+        executiveNoNotice.style.display = isNo ? "block" : "none";
+        execQuestions.style.display = isYes ? "block" : "none";
+        execMotivation.required = isYes;
+        execActivity.required = isYes;
+
+        if (!isYes) {
+          toggleError("execMotivation", false, execMotivation);
+          toggleError("execActivity", false, execActivity);
+        }
+      });
+    });
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+
+      if (!validatePage1()) return;
+      if (!validatePage2()) {
+        goToPage(2);
+        return;
+      }
+
+      const selectedExecutive = form.querySelector('input[name="applyExecutive"]:checked');
+      if (!selectedExecutive) {
+        toggleError("applyExecutive", true);
+        form.querySelector('input[name="applyExecutive"]').focus();
+        return;
+      }
+
+      let execMotivationVal = "";
+      let execActivityVal = "";
+
+      if (selectedExecutive.value === "예") {
+        let execValid = true;
+        let firstInvalid = null;
+
+        execMotivationVal = execMotivation.value.trim();
+        execActivityVal = execActivity.value.trim();
+
+        toggleError("execMotivation", !execMotivationVal, execMotivation);
+        if (!execMotivationVal) {
+          execValid = false;
+          firstInvalid = execMotivation;
+        }
+
+        toggleError("execActivity", !execActivityVal, execActivity);
+        if (!execActivityVal) {
+          execValid = false;
+          if (!firstInvalid) firstInvalid = execActivity;
+        }
+
+        if (!execValid) {
+          firstInvalid.scrollIntoView({ behavior: "smooth", block: "center" });
+          firstInvalid.focus({ preventScroll: true });
+          return;
+        }
+      }
+
+      const submittedAt = new Date().toISOString();
+      const routeText =
+        joinRoute.value === "기타"
+          ? `기타 (${joinRouteEtc.value.trim()})`
+          : joinRoute.value;
+      const phoneVal = phoneInput.value.replace(/\D/g, "");
+      const emailVal = document.getElementById("email").value.trim();
+      const socialVal = form.querySelector('input[name="socialParticipation"]:checked').value;
+
+      const payload = {
+        title: "2027-1 애니모어 신입 부원 모집",
+        consent: true,
+        name: form.name.value.trim(),
+        studentId: form.studentId.value.trim(),
+        major: form.major.value.trim(),
+        phone: phoneVal,
+        email: emailVal,
+        joinRoute: routeText,
+        intro: form.intro.value.trim(),
+        volunteerExp: form.volunteerExp.value.trim(),
+        desiredActivity: form.desiredActivity.value.trim(),
+        socialParticipation: socialVal,
+        applyExecutive: selectedExecutive.value,
+        execMotivation: execMotivationVal,
+        execActivity: execActivityVal,
+        submittedAt
+      };
+
+      const originalText = submitBtn.textContent;
+      submitBtn.disabled = true;
+      submitBtn.textContent = "저장 중...";
+
+      try {
+        await saveToGoogleSheet(payload);
+        showDone([
+          ["이름 / 학번", `${payload.name} (${payload.studentId})`],
+          ["전공 / 학부", payload.major],
+          ["연락처", payload.phone],
+          ["이메일", payload.email],
+          ["가입 경로", payload.joinRoute],
+          ["친목 활동 참여 의향", payload.socialParticipation],
+          ["집행부 지원", payload.applyExecutive],
+          ["제출 시각", new Date(submittedAt).toLocaleString("ko-KR")]
+        ]);
+      } catch (err) {
+        alert("스프레드시트 저장에 실패했어요. 웹 앱 URL과 배포 권한을 확인해 주세요.");
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = originalText;
+      }
+    });
+
+    form.addEventListener("reset", () => {
+      document.querySelectorAll(".error").forEach((el) => (el.style.display = "none"));
+      document.querySelectorAll(".is-invalid").forEach((el) => el.classList.remove("is-invalid"));
+      executiveNoNotice.style.display = "none";
+      execQuestions.style.display = "none";
+      execMotivation.required = false;
+      execActivity.required = false;
+      joinRouteEtc.style.display = "none";
+      joinRouteEtc.required = false;
+      goToPage(1);
+    });
+  </script>
+</body>
+</html>
